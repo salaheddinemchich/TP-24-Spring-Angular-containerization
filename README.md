@@ -22,9 +22,9 @@ The project is composed of the following services:
 - [Docker](https://www.docker.com/get-started) installed on your machine.
 
 ## 🏃‍♂️ Getting Started
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+<img width="1540" height="541" alt="image-2" src="https://github.com/user-attachments/assets/b594baa0-b535-4ff6-9c86-d38b108f6799" />
+<img width="1914" height="977" alt="image-1" src="https://github.com/user-attachments/assets/33351a7d-7658-404b-9014-927971d0544b" />
+
 
 1. **Clone the repository** (if not already done).
 
